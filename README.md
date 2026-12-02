@@ -224,3 +224,7 @@ Maintained by **[Dopic.app](https://dopic.app/)** — Privacy-first, 100% browse
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
+<a href="https://nologin.tools/badge/dopic-app">
+  <img src="https://nologin.tools/badges/flat.svg" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />
+</a>
