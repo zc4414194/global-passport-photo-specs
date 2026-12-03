@@ -221,6 +221,7 @@ Maintained by **[Dopic.app](https://dopic.app/)** — Privacy-first, 100% browse
 - **[Transparent Signature Extractor](https://dopic.app/tools/signature/)** — Extract paper signatures to transparent PNG
 - **[Lossless Image Compressor](https://dopic.app/tools/compress/)** — Compress to exact 20KB / 50KB / 100KB limits locally
 - **[SlideShare Reference Deck & Profile](https://www.slideshare.net/ssuser242f32)** — Official Dopic presentation slides & open specifications
+- **[SaaSHub Listing](https://www.saashub.com/dopic-alternatives)** — Verified SaaSHub directory profile & alternatives
 
 ## Official Android / Fire OS App (Amazon Appstore — ASIN `B0H9GYX8N8`)
 
