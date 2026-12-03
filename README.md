@@ -222,6 +222,12 @@ Maintained by **[Dopic.app](https://dopic.app/)** — Privacy-first, 100% browse
 - **[Lossless Image Compressor](https://dopic.app/tools/compress/)** — Compress to exact 20KB / 50KB / 100KB limits locally
 - **[SlideShare Reference Deck & Profile](https://www.slideshare.net/ssuser242f32)** — Official Dopic presentation slides & open specifications
 
+## Official Android / Fire OS App (Amazon Appstore — ASIN `B0H9GYX8N8`)
+
+- 🇺🇸 [Amazon US](https://www.amazon.com/dp/B0H9GYX8N8) · 🇬🇧 [Amazon UK](https://www.amazon.co.uk/dp/B0H9GYX8N8) · 🇩🇪 [Amazon DE](https://www.amazon.de/dp/B0H9GYX8N8)
+- 🇯🇵 [Amazon JP](https://www.amazon.co.jp/dp/B0H9GYX8N8) · 🇫🇷 [Amazon FR](https://www.amazon.fr/dp/B0H9GYX8N8) · 🇮🇹 [Amazon IT](https://www.amazon.it/dp/B0H9GYX8N8)
+- 🇪🇸 [Amazon ES](https://www.amazon.es/dp/B0H9GYX8N8) · 🇮🇳 [Amazon IN](https://www.amazon.in/dp/B0H9GYX8N8) · 🇲🇽 [Amazon MX](https://www.amazon.com.mx/dp/B0H9GYX8N8)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
