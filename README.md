@@ -222,6 +222,9 @@ Maintained by **[Dopic.app](https://dopic.app/)** — Privacy-first, 100% browse
 - **[Lossless Image Compressor](https://dopic.app/tools/compress/)** — Compress to exact 20KB / 50KB / 100KB limits locally
 - **[SlideShare Reference Deck & Profile](https://www.slideshare.net/ssuser242f32)** — Official Dopic presentation slides & open specifications
 - **[SaaSHub Listing](https://www.saashub.com/dopic-alternatives)** — Verified SaaSHub directory profile & alternatives
+- **[Zenodo (CERN) Permanent Archive](https://zenodo.org/records/24704089)** — Open-access dataset mirror with permanent DOI
+- **[Figshare Open Dataset Archive](https://figshare.com/articles/dataset/Global_Official_Passport_Visa_Photo_Specifications_121_Countries_2026_/35125939)** — 121-country 2026 biometric photo specifications
+- **[ORCID Researcher Profile](https://orcid.org/0009-0005-3333-5880)** — Verified maintainer identity & publications
 
 ## Official Android / Fire OS App (Amazon Appstore — ASIN `B0H9GYX8N8`)
 
