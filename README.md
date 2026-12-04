@@ -226,8 +226,9 @@ Maintained by **[Dopic.app](https://dopic.app/)** — Privacy-first, 100% browse
 - **[Figshare Open Dataset Archive](https://figshare.com/articles/dataset/Global_Official_Passport_Visa_Photo_Specifications_121_Countries_2026_/35125939)** — 121-country 2026 biometric photo specifications
 - **[ORCID Researcher Profile](https://orcid.org/0009-0005-3333-5880)** — Verified maintainer identity & publications
 
-## Official Android / Fire OS App (Amazon Appstore — ASIN `B0H9GYX8N8`)
+## Official Android / Fire OS App (Amazon Appstore & Huawei AppGallery)
 
+- 📱 **[Huawei AppGallery (Global)](https://appgallery.huawei.com/app/C120078589)** (`C120078589`)
 - 🇺🇸 [Amazon US](https://www.amazon.com/dp/B0H9GYX8N8) · 🇬🇧 [Amazon UK](https://www.amazon.co.uk/dp/B0H9GYX8N8) · 🇩🇪 [Amazon DE](https://www.amazon.de/dp/B0H9GYX8N8)
 - 🇯🇵 [Amazon JP](https://www.amazon.co.jp/dp/B0H9GYX8N8) · 🇫🇷 [Amazon FR](https://www.amazon.fr/dp/B0H9GYX8N8) · 🇮🇹 [Amazon IT](https://www.amazon.it/dp/B0H9GYX8N8)
 - 🇪🇸 [Amazon ES](https://www.amazon.es/dp/B0H9GYX8N8) · 🇮🇳 [Amazon IN](https://www.amazon.in/dp/B0H9GYX8N8) · 🇲🇽 [Amazon MX](https://www.amazon.com.mx/dp/B0H9GYX8N8)
