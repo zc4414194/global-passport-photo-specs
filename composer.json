@@ -1,0 +1,38 @@
+{
+    "name": "dopic/passport-specs",
+    "description": "Official passport, visa, and ID photo specifications for 121 countries (dimensions in mm/px, DPI, head ratio, and background hex) maintained by Dopic.app.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://dopic.app/",
+    "keywords": [
+        "passport",
+        "visa",
+        "id-photo",
+        "biometric",
+        "photo-specifications",
+        "dimensions",
+        "icao",
+        "dopic"
+    ],
+    "authors": [
+        {
+            "name": "Dopic Studio",
+            "homepage": "https://dopic.app/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/zc4414194/global-passport-photo-specs/issues",
+        "source": "https://github.com/zc4414194/global-passport-photo-specs",
+        "docs": "https://dopic.app/"
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dopic\\PassportSpecs\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
