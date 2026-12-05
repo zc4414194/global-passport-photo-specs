@@ -228,6 +228,7 @@ Maintained by **[Dopic.app](https://dopic.app/)** — Privacy-first, 100% browse
 
 ## Official Android / Fire OS App (Amazon Appstore & Huawei AppGallery)
 
+- 🧩 **[WordPress.org Official Plugin (DR 96)](https://wordpress.org/plugins/dopic-local-webp-image-optimizer/)** — Dopic Exact-KB Image Compressor for WebP
 - 📱 **[Huawei AppGallery (Global)](https://appgallery.huawei.com/app/C120078589)** (`C120078589`)
 - 🇺🇸 [Amazon US](https://www.amazon.com/dp/B0H9GYX8N8) · 🇬🇧 [Amazon UK](https://www.amazon.co.uk/dp/B0H9GYX8N8) · 🇩🇪 [Amazon DE](https://www.amazon.de/dp/B0H9GYX8N8)
 - 🇯🇵 [Amazon JP](https://www.amazon.co.jp/dp/B0H9GYX8N8) · 🇫🇷 [Amazon FR](https://www.amazon.fr/dp/B0H9GYX8N8) · 🇮🇹 [Amazon IT](https://www.amazon.it/dp/B0H9GYX8N8)
